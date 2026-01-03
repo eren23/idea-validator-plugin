@@ -1,0 +1,15 @@
+{
+  "name": "idea-validator",
+  "version": "1.1.0",
+  "description": "Validate business ideas and plan marketing strategies with structured checklists, budget-aware recommendations, and version tracking",
+  "skills": [
+    "./skills/validate-idea/skill.md",
+    "./skills/marketing-strategy/skill.md"
+  ],
+  "commands": [
+    "./commands/validate.md",
+    "./commands/validate-resume.md",
+    "./commands/marketing.md",
+    "./commands/marketing-resume.md"
+  ]
+}
